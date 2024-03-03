@@ -8,7 +8,7 @@ This guide will walk you through setting up the server.
    ```
    git clone https://github.com/damp11113/IDRB.git
    ```
-2. Navigate to the `/IDRB/Server` directory.
+2. Navigate to the `IDRB/Server` directory.
 
 ### Python Package Setup
 
